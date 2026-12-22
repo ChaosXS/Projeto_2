@@ -4,6 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lista de contatos</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { max-width: 760px; margin: 0 auto; padding: 16px; font-family: system-ui, sans-serif; color: #252538; }
+        header { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+        header img { width: 64px; height: auto; max-width: 100%; }
+        form { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0; }
+        form input { flex: 1 1 180px; min-width: 0; padding: 10px; }
+        form button { padding: 10px 14px; cursor: pointer; }
+        table { width: 100%; table-layout: fixed; border-collapse: collapse; }
+        th, td { padding: 10px 8px; border-bottom: 1px solid #dedee9; overflow-wrap: anywhere; text-align: left; }
+        @media (max-width: 480px) { form input, form button { flex: 1 1 100%; } }
+    </style>
 </head>
 <body>
     <header>

@@ -16,8 +16,11 @@ Abra `index.html` no navegador; o comportamento está em `main.js`.
 
 Melhoria planejada: adicionar persistência e validação adicional dos dados. Veja também a [agenda em React e Redux](https://github.com/ChaosXS/projeto-32).
 
-Projeto de estudo. A execução ainda não foi validada nesta revisão.
+Projeto de estudo.
 
 ## Verificações
 
-A inserção de entradas como texto, a prevenção de campos vazios e a limpeza dos campos passaram em testes de lógica com DOM simulado. A interface ainda precisa de teste em um navegador completo.
+A inserção de entradas como texto, a prevenção de campos vazios e a limpeza dos campos passaram em testes de lógica com DOM simulado. A interface foi retestada em um navegador completo.
+
+## Revisão local — 22/12/2026
+Adição de contato, campos e responsividade (390 px) retestados no Chromium.
