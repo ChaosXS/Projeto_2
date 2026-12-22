@@ -6,17 +6,22 @@ form.addEventListener('submit', function(e) {
     const inputNomeDoContato = document.getElementById('nome-contato');
     const inputNumeroDoContato = document.getElementById('numero-contato');
 
-    const linha = `
-        <tr>
-            <td>${inputNomeDoContato.value}</td>
-            <td>${inputNumeroDoContato.value}</td>
-        </tr>
-    `;
+    const nome = inputNomeDoContato.value.trim();
+    const numero = inputNumeroDoContato.value.trim();
+
+    if (!nome || !numero) return;
+
+    const linha = document.createElement('tr');
+    const celulaNome = document.createElement('td');
+    const celulaNumero = document.createElement('td');
+
+    celulaNome.textContent = nome;
+    celulaNumero.textContent = numero;
+    linha.append(celulaNome, celulaNumero);
 
     const corpoTabela = document.querySelector('tbody');
-    corpoTabela.innerHTML += linha;
+    corpoTabela.appendChild(linha);
 
     inputNomeDoContato.value = '';
     inputNumeroDoContato.value = '';
 });
-
