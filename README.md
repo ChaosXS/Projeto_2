@@ -14,6 +14,10 @@ Abra `index.html` no navegador; o comportamento está em `main.js`.
 
 ## Observações
 
-Melhoria planejada: validar os dados e inserir texto sem interpretar HTML digitado. Veja também a [agenda em React e Redux](https://github.com/ChaosXS/projeto-32).
+Melhoria planejada: adicionar persistência e validação adicional dos dados. Veja também a [agenda em React e Redux](https://github.com/ChaosXS/projeto-32).
 
 Projeto de estudo. A execução ainda não foi validada nesta revisão.
+
+## Verificações
+
+A inserção de entradas como texto, a prevenção de campos vazios e a limpeza dos campos passaram em testes de lógica com DOM simulado. A interface ainda precisa de teste em um navegador completo.
